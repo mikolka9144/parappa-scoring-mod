@@ -708,7 +708,7 @@ class Parapa extends Module
     freestylePrevArrow = freestyleCurrentArrow;
 
     trace(Std.string(freestyleSoundIndex));
-    freestyleSound.play(true);
+    if (freestyleSound != null) freestyleSound.play(true);
   }
 
   function goCool():Void
@@ -750,7 +750,11 @@ class Parapa extends Module
     else
       PlayState.instance.playerStrumline.visible = true;
     PlayState.instance.opponentStrumline.visible = true;
-    if (FlxG.onMobile) PlayState.instance.opponentStrumline.notes.visible = false;
+    if (FlxG.onMobile)
+    {
+      PlayState.instance.opponentStrumline.notes.visible = false;
+      PlayState.instance.opponentStrumline.holdNotes.visible = false;
+    }
     PlayState.instance.vocals.volume = 1;
     playerGrade = 0;
   }
