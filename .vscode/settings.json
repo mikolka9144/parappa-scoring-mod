@@ -56,33 +56,6 @@
   "xml.format.maxLineWidth": 0,
   "xml.format.grammarAwareFormatting": true,
 
-  //Json scemes
-  "json.schemas": [
-    {
-      "fileMatch": ["**/_polymod_meta.json"],
-      "url": "/.vscode/fnf_schemas/manifest.json"
-    },
-    {
-      "fileMatch": ["**/data/levels/*.json"],
-      "url": "/.vscode/fnf_schemas/levels.json"
-    },
-    {
-      "fileMatch": ["**/data/stages/*.json"],
-      "url": "/.vscode/fnf_schemas/stages.json"
-    },
-    {
-      "fileMatch": ["**/data/characters/*.json"],
-      "url": "/.vscode/fnf_schemas/chars.json"
-    },
-    {
-      "fileMatch": ["**/data/players/*.json"],
-      "url": "/.vscode/fnf_schemas/players.json"
-    },
-    {
-      "fileMatch": ["**/data/notestyles/*.json"],
-      "url": "/.vscode/fnf_schemas/notestyle.json"
-    }
-  ],
   // Generic file formatting style configuration
   "files.insertFinalNewline": true,
   "files.trimFinalNewlines": false,

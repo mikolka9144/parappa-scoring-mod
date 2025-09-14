@@ -116,6 +116,8 @@ tmp.tmp
 
 dev-display.hxml
 
+export
+
 .DS_Store
 .history
 tests/sourcemaps/bin

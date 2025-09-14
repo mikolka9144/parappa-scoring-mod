@@ -2,32 +2,16 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "type": "node-terminal",
+      "type": "funkin-run-game",
       "request": "launch",
-      "name": "Compile mod",
-      "command": "./compiler.exe just-compile ; exit",
-      "cwd": "${workspaceFolder}"
+      "name": "Compile & Run FNF mod",
+      "preLaunchTask": "Funk: Compile current V-Slice mod"
     },
     {
-      "type": "node-terminal",
+      "type": "funkin-run-game",
       "request": "launch",
-      "name": "Export mod",
-      "command": "./compiler.exe export ; exit",
-      "cwd": "${workspaceFolder}"
-    },
-    {
-      "type": "node-terminal",
-      "request": "launch",
-      "name": "Compile&Launch mod",
-      "command": "./compiler.exe run ; exit",
-      "cwd": "${workspaceFolder}"
-    },
-    {
-      "type": "node-terminal",
-      "request": "launch",
-      "name": "Launch mod",
-      "command": "./compiler.exe just-run ; exit",
-      "cwd": "${workspaceFolder}"
+      "name": "Just run FNF",
+      "preLaunchTask": ""
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "title": "Parappa scoring system",
   "description": "V-slice port and continuation of the original mod",
-  "authors": [
+  "contributors": [
     {
       "name": "Mikolka9144"
     },
@@ -9,7 +9,7 @@
       "name": "Doggydentures"
     }
   ],
-  "api_version": "0.5.3",
+  "api_version": "0.7.3",
   "mod_version": "2.1.0",
   "license": "Apache License 2.0"
 }
